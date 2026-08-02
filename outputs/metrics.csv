@@ -1,0 +1,3 @@
+model,MAE_m3s,RMSE_m3s,R2,NSE
+Random Forest,40.654,107.504,0.854,0.854
+Persistence baseline,44.756,122.253,0.811,0.811
